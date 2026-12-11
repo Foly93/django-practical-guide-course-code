@@ -48,6 +48,7 @@ def monthly_challenge(request, month):
     try:
         challenge_text = monthly_challenges[month]
         return render(request, "challenges/challenge.html", {
+            "title" : month.title(),
             "text": challenge_text
         })
     except:
